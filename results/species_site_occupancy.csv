@@ -1,0 +1,175 @@
+species,iucn_category,iucn_label,conservation_weight,is_threatened,n_sites_detected,is_single_site,is_single_site_threatened,sites_detected
+Hippoglossoides platessoides,EN,Endangered,4,True,1,True,True,Sample.76
+Melanogrammus aeglefinus,VU,Vulnerable,3,True,1,True,True,Sample.28
+Pseudopleuronectes americanus,VU,Vulnerable,3,True,1,True,True,Sample.28
+Hippoglossus hippoglossus,NT,Near Threatened,2,False,1,True,False,Sample.28
+Prionace glauca,NT,Near Threatened,2,False,1,True,False,Sample.22
+Balaenoptera acutorostrata,LC,Least Concern,1,False,1,True,False,Sample.23
+Bathypolypus pugniger,LC,Least Concern,1,False,1,True,False,Sample.22
+Canis lupus,LC,Least Concern,1,False,1,True,False,Sample.87
+Clupea harengus,LC,Least Concern,1,False,1,True,False,Sample.30
+Halichoerus grypus,LC,Least Concern,1,False,1,True,False,Sample.15
+Lagenorhynchus acutus,LC,Least Concern,1,False,1,True,False,Sample.35
+Meleagris gallopavo,LC,Least Concern,1,False,1,True,False,Sample.66
+Scomber scombrus,LC,Least Concern,1,False,5,False,False,"Sample.4, Sample.58, Sample.83, Sample.85, Sample.86"
+Amphipholis squamata,NE,Not Evaluated,0,False,1,True,False,Sample.46
+Anaphothrips obscurus,NE,Not Evaluated,0,False,1,True,False,Sample.20
+Anobothrus gracilis,NE,Not Evaluated,0,False,1,True,False,Sample.25
+Bipalponephtys neotena,NE,Not Evaluated,0,False,1,True,False,Sample.8
+Bougainvillia muscus,NE,Not Evaluated,0,False,1,True,False,Sample.10
+Brada villosa,NE,Not Evaluated,0,False,1,True,False,Sample.23
+Chaetoderma nitidulum,NE,Not Evaluated,0,False,1,True,False,Sample.25
+Chrysoperla rufilabris,NE,Not Evaluated,0,False,1,True,False,Sample.28
+Clausocalanus pergens,NE,Not Evaluated,0,False,1,True,False,Sample.63
+Colus stimpsoni,NE,Not Evaluated,0,False,1,True,False,Sample.66
+Crella elegans,NE,Not Evaluated,0,False,1,True,False,Sample.39
+Crossaster papposus,NE,Not Evaluated,0,False,1,True,False,Sample.23
+Ctenodiscus crispatus,NE,Not Evaluated,0,False,1,True,False,Sample.66
+Cyanea capillata,NE,Not Evaluated,0,False,1,True,False,Sample.17
+Dendrobeania multiseriata,NE,Not Evaluated,0,False,1,True,False,Sample.40
+Diaphoreolis viridis,NE,Not Evaluated,0,False,1,True,False,Sample.2
+Dorvillea kastjani,NE,Not Evaluated,0,False,1,True,False,Sample.25
+Doto coronata,NE,Not Evaluated,0,False,1,True,False,Sample.50
+Dynamena pumila,NE,Not Evaluated,0,False,1,True,False,Sample.9
+Ennucula tenuis,NE,Not Evaluated,0,False,1,True,False,Sample.68
+Eualus pusiolus,NE,Not Evaluated,0,False,1,True,False,Sample.1
+Galathowenia oculata,NE,Not Evaluated,0,False,1,True,False,Sample.17
+Glycera capitata,NE,Not Evaluated,0,False,1,True,False,Sample.19
+Glycera dibranchiata,NE,Not Evaluated,0,False,1,True,False,Sample.85
+Halocladius variabilis,NE,Not Evaluated,0,False,1,True,False,Sample.28
+Ischyrocerus anguipes,NE,Not Evaluated,0,False,1,True,False,Sample.48
+Lanassa venusta,NE,Not Evaluated,0,False,1,True,False,Sample.23
+Laona quadrata,NE,Not Evaluated,0,False,1,True,False,Sample.68
+Laphania boecki,NE,Not Evaluated,0,False,1,True,False,Sample.24
+Lebbeus groenlandicus,NE,Not Evaluated,0,False,1,True,False,Sample.1
+Lepidonotus squamatus,NE,Not Evaluated,0,False,1,True,False,Sample.10
+Leptasterias polaris,NE,Not Evaluated,0,False,1,True,False,Sample.18
+Littorina littorea,NE,Not Evaluated,0,False,1,True,False,Sample.10
+Lizzia blondina,NE,Not Evaluated,0,False,1,True,False,Sample.67
+Lophius americanus,NE,Not Evaluated,0,False,1,True,False,Sample.28
+Lumpenus lampretaeformis,NE,Not Evaluated,0,False,1,True,False,Sample.28
+Macoma calcarea,NE,Not Evaluated,0,False,1,True,False,Sample.66
+Maliattha synochitis,NE,Not Evaluated,0,False,1,True,False,Sample.28
+Margarites costalis,NE,Not Evaluated,0,False,1,True,False,Sample.16
+Monocorophium insidiosum,NE,Not Evaluated,0,False,1,True,False,Sample.86
+Nanomia cara,NE,Not Evaluated,0,False,1,True,False,Sample.78
+Ophiacantha bidentata,NE,Not Evaluated,0,False,1,True,False,Sample.23
+Ophiura robusta,NE,Not Evaluated,0,False,1,True,False,Sample.66
+Ophiura sarsii,NE,Not Evaluated,0,False,1,True,False,Sample.20
+Pholoe minuta,NE,Not Evaluated,0,False,1,True,False,Sample.9
+Pollachius virens,NE,Not Evaluated,0,False,1,True,False,Sample.48
+Polydora onagawaensis,NE,Not Evaluated,0,False,1,True,False,Sample.85
+Pseudocalanus minutus,NE,Not Evaluated,0,False,1,True,False,Sample.7
+Pseudopotamilla reniformis,NE,Not Evaluated,0,False,1,True,False,Sample.39
+Ptychogena crocea,NE,Not Evaluated,0,False,1,True,False,Sample.1
+Sabellides octocirrata,NE,Not Evaluated,0,False,1,True,False,Sample.65
+Sarsia tubulosa,NE,Not Evaluated,0,False,1,True,False,Sample.4
+Scoloplos armiger,NE,Not Evaluated,0,False,1,True,False,Sample.38
+Sphaerotylus capitatus,NE,Not Evaluated,0,False,1,True,False,Sample.40
+Stephanasterias albula,NE,Not Evaluated,0,False,1,True,False,Sample.33
+Testudinalia testudinalis,NE,Not Evaluated,0,False,1,True,False,Sample.4
+Thyasira gouldii,NE,Not Evaluated,0,False,1,True,False,Sample.22
+Thysanoessa raschii,NE,Not Evaluated,0,False,1,True,False,Sample.83
+Turbonilla powhatani,NE,Not Evaluated,0,False,1,True,False,Sample.86
+Urophycis chuss,NE,Not Evaluated,0,False,1,True,False,Sample.28
+Urophycis tenuis,NE,Not Evaluated,0,False,1,True,False,Sample.28
+Urticina crassicornis,NE,Not Evaluated,0,False,1,True,False,Sample.39
+Arenicola marina,NE,Not Evaluated,0,False,2,False,False,"Sample.40, Sample.46"
+Astrotorhynchus intermedius,NE,Not Evaluated,0,False,2,False,False,"Sample.11, Sample.44"
+Clytia hemisphaerica,NE,Not Evaluated,0,False,2,False,False,"Sample.46, Sample.48"
+Coryphella gracilis,NE,Not Evaluated,0,False,2,False,False,"Sample.5, Sample.80"
+Coryphella verrucosa,NE,Not Evaluated,0,False,2,False,False,"Sample.42, Sample.86"
+Eurytemora herdmani,NE,Not Evaluated,0,False,2,False,False,"Sample.8, Sample.86"
+Gorgonocephalus arcticus,NE,Not Evaluated,0,False,2,False,False,"Sample.20, Sample.22"
+Halcampa chrysanthellum,NE,Not Evaluated,0,False,2,False,False,"Sample.44, Sample.68"
+Hyas coarctatus,NE,Not Evaluated,0,False,2,False,False,"Sample.38, Sample.68"
+Jassa marmorata,NE,Not Evaluated,0,False,2,False,False,"Sample.48, Sample.86"
+Leaena ebranchiata,NE,Not Evaluated,0,False,2,False,False,"Sample.22, Sample.23"
+Marenzelleria viridis,NE,Not Evaluated,0,False,2,False,False,"Sample.17, Sample.86"
+Mytilus galloprovincialis,NE,Not Evaluated,0,False,2,False,False,"Sample.4, Sample.45"
+Myxicola infundibulum,NE,Not Evaluated,0,False,2,False,False,"Sample.30, Sample.5"
+Parvicardium pinnulatum,NE,Not Evaluated,0,False,2,False,False,"Sample.7, Sample.9"
+Plocamionida ambigua,NE,Not Evaluated,0,False,2,False,False,"Sample.14, Sample.40"
+Prionospio steenstrupi,NE,Not Evaluated,0,False,2,False,False,"Sample.22, Sample.8"
+Pseudocalanus major,NE,Not Evaluated,0,False,2,False,False,"Sample.50, Sample.7"
+Semibalanus balanoides,NE,Not Evaluated,0,False,2,False,False,"Sample.51, Sample.86"
+Strongylocentrotus pallidus,NE,Not Evaluated,0,False,2,False,False,"Sample.30, Sample.75"
+Synchaeta vorax,NE,Not Evaluated,0,False,2,False,False,"Sample.15, Sample.17"
+Terschellingia longicaudata,NE,Not Evaluated,0,False,2,False,False,"Sample.8, Sample.9"
+Turtonia minuta,NE,Not Evaluated,0,False,2,False,False,"Sample.47, Sample.48"
+Yoldia scissurata,NE,Not Evaluated,0,False,2,False,False,"Sample.23, Sample.66"
+Yoldiella nana,NE,Not Evaluated,0,False,2,False,False,"Sample.30, Sample.65"
+Zoarces americanus,NE,Not Evaluated,0,False,2,False,False,"Sample.25, Sample.65"
+Ammodytes dubius,NE,Not Evaluated,0,False,3,False,False,"Sample.19, Sample.35, Sample.76"
+Asterias forbesi,NE,Not Evaluated,0,False,3,False,False,"Sample.42, Sample.48, Sample.52"
+Boreochiton ruber,NE,Not Evaluated,0,False,3,False,False,"Sample.40, Sample.41, Sample.86"
+Microstomum compositum,NE,Not Evaluated,0,False,3,False,False,"Sample.10, Sample.11, Sample.72"
+Microstomum crildensis,NE,Not Evaluated,0,False,3,False,False,"Sample.7, Sample.8, Sample.9"
+Mitrocomella polydiademata,NE,Not Evaluated,0,False,3,False,False,"Sample.19, Sample.28, Sample.56"
+Mytilus edulis,NE,Not Evaluated,0,False,3,False,False,"Sample.36, Sample.45, Sample.46"
+Polycirrus eximius,NE,Not Evaluated,0,False,3,False,False,"Sample.1, Sample.15, Sample.44"
+Proclea malmgreni,NE,Not Evaluated,0,False,3,False,False,"Sample.24, Sample.25, Sample.65"
+Pseudocalanus mimus,NE,Not Evaluated,0,False,3,False,False,"Sample.15, Sample.62, Sample.84"
+Scoloplos acutus,NE,Not Evaluated,0,False,3,False,False,"Sample.49, Sample.7, Sample.8"
+Acartia longiremis,NE,Not Evaluated,0,False,4,False,False,"Sample.11, Sample.18, Sample.83, Sample.85"
+Amphitrite cirrata,NE,Not Evaluated,0,False,4,False,False,"Sample.23, Sample.24, Sample.4, Sample.83"
+Aphrodita hastata,NE,Not Evaluated,0,False,4,False,False,"Sample.17, Sample.18, Sample.19, Sample.66"
+Arctica islandica,NE,Not Evaluated,0,False,4,False,False,"Sample.79, Sample.83, Sample.84, Sample.85"
+Balanus crenatus,NE,Not Evaluated,0,False,4,False,False,"Sample.28, Sample.31, Sample.45, Sample.5"
+Boltenia echinata,NE,Not Evaluated,0,False,4,False,False,"Sample.1, Sample.17, Sample.2, Sample.84"
+Centropages hamatus,NE,Not Evaluated,0,False,4,False,False,"Sample.11, Sample.36, Sample.5, Sample.7"
+Chlamys islandica,NE,Not Evaluated,0,False,4,False,False,"Sample.20, Sample.21, Sample.22, Sample.23"
+Clathria unica,NE,Not Evaluated,0,False,4,False,False,"Sample.34, Sample.35, Sample.59, Sample.68"
+Clymenella zonalis,NE,Not Evaluated,0,False,4,False,False,"Sample.24, Sample.25, Sample.68, Sample.71"
+Halisarca dujardinii,NE,Not Evaluated,0,False,4,False,False,"Sample.44, Sample.45, Sample.50, Sample.56"
+Halocynthia pyriformis,NE,Not Evaluated,0,False,4,False,False,"Sample.15, Sample.16, Sample.4, Sample.5"
+Laonice cirrata,NE,Not Evaluated,0,False,4,False,False,"Sample.11, Sample.35, Sample.39, Sample.71"
+Meganyctiphanes norvegica,NE,Not Evaluated,0,False,4,False,False,"Sample.24, Sample.30, Sample.35, Sample.46"
+Tergipes tergipes,NE,Not Evaluated,0,False,4,False,False,"Sample.1, Sample.15, Sample.2, Sample.50"
+Dendrobeania murrayana,NE,Not Evaluated,0,False,5,False,False,"Sample.14, Sample.16, Sample.56, Sample.79, Sample.80"
+Nicomache minor,NE,Not Evaluated,0,False,5,False,False,"Sample.17, Sample.20, Sample.21, Sample.38, Sample.81"
+Tiaropsis multicirrata,NE,Not Evaluated,0,False,5,False,False,"Sample.44, Sample.47, Sample.84, Sample.86, Sample.9"
+Echinarachnius parma,NE,Not Evaluated,0,False,6,False,False,"Sample.16, Sample.17, Sample.18, Sample.19, Sample.20, Sample.85"
+Ectyonopsis pluridentata,NE,Not Evaluated,0,False,6,False,False,"Sample.18, Sample.38, Sample.39, Sample.50, Sample.56, Sample.85"
+Lucernaria quadricornis,NE,Not Evaluated,0,False,6,False,False,"Sample.2, Sample.4, Sample.41, Sample.44, Sample.46, Sample.5"
+Mytilus trossulus,NE,Not Evaluated,0,False,6,False,False,"Sample.10, Sample.42, Sample.51, Sample.83, Sample.86, Sample.87"
+Polygordius jouinae,NE,Not Evaluated,0,False,6,False,False,"Sample.18, Sample.4, Sample.44, Sample.49, Sample.83, Sample.84"
+Ptomascopus morio,NE,Not Evaluated,0,False,6,False,False,"Sample.10, Sample.30, Sample.39, Sample.7, Sample.8, Sample.9"
+Nothria conchylega,NE,Not Evaluated,0,False,7,False,False,"Sample.22, Sample.35, Sample.61, Sample.71, Sample.72, Sample.75, Sample.76"
+Ophelina acuminata,NE,Not Evaluated,0,False,7,False,False,"Sample.19, Sample.20, Sample.21, Sample.22, Sample.23, Sample.24, Sample.25"
+Temora longicornis,NE,Not Evaluated,0,False,7,False,False,"Sample.10, Sample.38, Sample.47, Sample.52, Sample.62, Sample.80, Sample.83"
+Alitta virens,NE,Not Evaluated,0,False,8,False,False,"Sample.10, Sample.44, Sample.46, Sample.47, Sample.48, Sample.8, Sample.83, Sample.84"
+Leptasterias littoralis,NE,Not Evaluated,0,False,8,False,False,"Sample.1, Sample.14, Sample.15, Sample.22, Sample.38, Sample.44, Sample.46, Sample.84"
+Nicomache lumbricalis,NE,Not Evaluated,0,False,8,False,False,"Sample.19, Sample.20, Sample.21, Sample.22, Sample.23, Sample.24, Sample.34, Sample.71"
+Pleopis polyphemoides,NE,Not Evaluated,0,False,8,False,False,"Sample.11, Sample.47, Sample.51, Sample.64, Sample.7, Sample.8, Sample.87, Sample.9"
+Terebellides stroemii,NE,Not Evaluated,0,False,8,False,False,"Sample.23, Sample.24, Sample.29, Sample.30, Sample.65, Sample.66, Sample.68, Sample.75"
+Lacuna vincta,NE,Not Evaluated,0,False,9,False,False,"Sample.11, Sample.41, Sample.44, Sample.46, Sample.48, Sample.51, Sample.85, Sample.86, Sample.87"
+Phyllodoce maculata,NE,Not Evaluated,0,False,9,False,False,"Sample.1, Sample.11, Sample.15, Sample.2, Sample.44, Sample.46, Sample.5, Sample.83, Sample.85"
+Strongylocentrotus droebachiensis,NE,Not Evaluated,0,False,9,False,False,"Sample.2, Sample.21, Sample.22, Sample.44, Sample.45, Sample.50, Sample.72, Sample.84, Sample.85"
+Hybocodon prolifer,NE,Not Evaluated,0,False,10,False,False,"Sample.38, Sample.44, Sample.45, Sample.56, Sample.57, Sample.62, Sample.68, Sample.69, Sample.8, Sample.83"
+Metridium senile,NE,Not Evaluated,0,False,10,False,False,"Sample.15, Sample.38, Sample.40, Sample.49, Sample.54, Sample.55, Sample.56, Sample.58, Sample.64, Sample.84"
+Homo sapiens,NE,Not Evaluated,0,False,11,False,False,"Sample.13, Sample.27, Sample.28, Sample.50, Sample.55, Sample.59, Sample.60, Sample.61, Sample.66, Sample.74, Sample.85"
+Hymeraphia stellifera,NE,Not Evaluated,0,False,11,False,False,"Sample.15, Sample.19, Sample.23, Sample.33, Sample.35, Sample.38, Sample.39, Sample.40, Sample.66, Sample.75, Sample.76"
+Membranipora membranacea,NE,Not Evaluated,0,False,11,False,False,"Sample.11, Sample.2, Sample.41, Sample.43, Sample.47, Sample.5, Sample.55, Sample.57, Sample.81, Sample.86, Sample.87"
+Pherusa affinis,NE,Not Evaluated,0,False,11,False,False,"Sample.10, Sample.2, Sample.41, Sample.42, Sample.45, Sample.46, Sample.47, Sample.48, Sample.5, Sample.7, Sample.80"
+Calycella syringa,NE,Not Evaluated,0,False,12,False,False,"Sample.10, Sample.15, Sample.2, Sample.4, Sample.43, Sample.44, Sample.45, Sample.46, Sample.5, Sample.50, Sample.83, Sample.84"
+Halichondria panicea,NE,Not Evaluated,0,False,12,False,False,"Sample.33, Sample.39, Sample.4, Sample.40, Sample.41, Sample.42, Sample.46, Sample.49, Sample.51, Sample.52, Sample.80, Sample.83"
+Euclymene zonalis,NE,Not Evaluated,0,False,13,False,False,"Sample.18, Sample.19, Sample.20, Sample.21, Sample.23, Sample.24, Sample.25, Sample.59, Sample.65, Sample.66, Sample.68, Sample.75, Sample.76"
+Calanus finmarchicus,NE,Not Evaluated,0,False,14,False,False,"Sample.10, Sample.35, Sample.42, Sample.51, Sample.52, Sample.57, Sample.62, Sample.64, Sample.73, Sample.74, Sample.78, Sample.79, Sample.81, Sample.82"
+Haliclona oculata,NE,Not Evaluated,0,False,14,False,False,"Sample.1, Sample.14, Sample.15, Sample.16, Sample.38, Sample.39, Sample.40, Sample.44, Sample.46, Sample.49, Sample.5, Sample.50, Sample.54, Sample.56"
+Micrura varicolor,NE,Not Evaluated,0,False,14,False,False,"Sample.2, Sample.4, Sample.40, Sample.44, Sample.45, Sample.46, Sample.49, Sample.5, Sample.50, Sample.54, Sample.56, Sample.80, Sample.83, Sample.84"
+Paracalanus parvus,NE,Not Evaluated,0,False,14,False,False,"Sample.26, Sample.31, Sample.32, Sample.37, Sample.51, Sample.52, Sample.57, Sample.58, Sample.62, Sample.70, Sample.73, Sample.74, Sample.77, Sample.78"
+Acartia hudsonica,NE,Not Evaluated,0,False,17,False,False,"Sample.1, Sample.10, Sample.11, Sample.2, Sample.4, Sample.41, Sample.44, Sample.45, Sample.5, Sample.60, Sample.7, Sample.8, Sample.83, Sample.85, Sample.86, Sample.87, Sample.9"
+Asterias rubens,NE,Not Evaluated,0,False,17,False,False,"Sample.11, Sample.2, Sample.25, Sample.38, Sample.39, Sample.4, Sample.44, Sample.45, Sample.46, Sample.48, Sample.49, Sample.5, Sample.50, Sample.83, Sample.85, Sample.86, Sample.87"
+Modiolus modiolus,NE,Not Evaluated,0,False,17,False,False,"Sample.1, Sample.11, Sample.38, Sample.40, Sample.41, Sample.45, Sample.46, Sample.49, Sample.5, Sample.50, Sample.51, Sample.54, Sample.78, Sample.83, Sample.85, Sample.86, Sample.87"
+Thelepus cincinnatus,NE,Not Evaluated,0,False,17,False,False,"Sample.15, Sample.17, Sample.20, Sample.21, Sample.23, Sample.35, Sample.38, Sample.39, Sample.40, Sample.59, Sample.60, Sample.61, Sample.66, Sample.71, Sample.72, Sample.75, Sample.76"
+Metridia lucens,NE,Not Evaluated,0,False,19,False,False,"Sample.14, Sample.15, Sample.21, Sample.23, Sample.24, Sample.29, Sample.30, Sample.33, Sample.34, Sample.35, Sample.54, Sample.56, Sample.59, Sample.60, Sample.61, Sample.71, Sample.72, Sample.76, Sample.80"
+Pseudocalanus moultoni,NE,Not Evaluated,0,False,20,False,False,"Sample.1, Sample.14, Sample.15, Sample.17, Sample.18, Sample.2, Sample.29, Sample.38, Sample.39, Sample.40, Sample.44, Sample.45, Sample.50, Sample.60, Sample.7, Sample.79, Sample.8, Sample.80, Sample.83, Sample.9"
+Orthopyxis integra,NE,Not Evaluated,0,False,22,False,False,"Sample.1, Sample.11, Sample.16, Sample.2, Sample.4, Sample.41, Sample.42, Sample.44, Sample.45, Sample.46, Sample.47, Sample.49, Sample.5, Sample.50, Sample.51, Sample.54, Sample.55, Sample.79, Sample.83, Sample.85, Sample.86, Sample.87"
+Obelia longissima,NE,Not Evaluated,0,False,25,False,False,"Sample.1, Sample.11, Sample.14, Sample.15, Sample.16, Sample.2, Sample.28, Sample.38, Sample.39, Sample.4, Sample.45, Sample.46, Sample.48, Sample.49, Sample.5, Sample.50, Sample.55, Sample.58, Sample.7, Sample.8, Sample.80, Sample.81, Sample.83, Sample.84, Sample.85"
+Tortanus discaudatus,NE,Not Evaluated,0,False,31,False,False,"Sample.10, Sample.11, Sample.14, Sample.15, Sample.17, Sample.2, Sample.38, Sample.39, Sample.4, Sample.41, Sample.42, Sample.44, Sample.45, Sample.46, Sample.47, Sample.48, Sample.49, Sample.51, Sample.52, Sample.63, Sample.69, Sample.7, Sample.77, Sample.8, Sample.80, Sample.81, Sample.83, Sample.84, Sample.85, Sample.87, Sample.9"
+Obelia geniculata,NE,Not Evaluated,0,False,45,False,False,"Sample.1, Sample.10, Sample.11, Sample.15, Sample.16, Sample.2, Sample.28, Sample.32, Sample.34, Sample.38, Sample.39, Sample.4, Sample.40, Sample.41, Sample.42, Sample.43, Sample.44, Sample.45, Sample.46, Sample.47, Sample.48, Sample.49, Sample.5, Sample.50, Sample.51, Sample.52, Sample.55, Sample.56, Sample.57, Sample.58, Sample.62, Sample.63, Sample.64, Sample.65, Sample.68, Sample.69, Sample.77, Sample.78, Sample.79, Sample.81, Sample.82, Sample.83, Sample.84, Sample.86, Sample.87"
+Evadne nordmanni,NE,Not Evaluated,0,False,48,False,False,"Sample.1, Sample.10, Sample.11, Sample.16, Sample.2, Sample.21, Sample.23, Sample.27, Sample.36, Sample.38, Sample.39, Sample.4, Sample.40, Sample.41, Sample.42, Sample.43, Sample.44, Sample.45, Sample.46, Sample.48, Sample.5, Sample.50, Sample.51, Sample.52, Sample.54, Sample.55, Sample.56, Sample.57, Sample.58, Sample.62, Sample.63, Sample.64, Sample.69, Sample.7, Sample.70, Sample.73, Sample.77, Sample.78, Sample.79, Sample.8, Sample.80, Sample.82, Sample.83, Sample.84, Sample.85, Sample.86, Sample.87, Sample.9"
+Pseudocalanus newmani,NE,Not Evaluated,0,False,51,False,False,"Sample.1, Sample.10, Sample.11, Sample.12, Sample.14, Sample.15, Sample.16, Sample.17, Sample.2, Sample.20, Sample.32, Sample.38, Sample.4, Sample.41, Sample.42, Sample.43, Sample.45, Sample.47, Sample.48, Sample.49, Sample.5, Sample.50, Sample.51, Sample.52, Sample.54, Sample.55, Sample.56, Sample.57, Sample.58, Sample.59, Sample.62, Sample.63, Sample.64, Sample.69, Sample.7, Sample.70, Sample.75, Sample.77, Sample.78, Sample.79, Sample.8, Sample.80, Sample.81, Sample.82, Sample.83, Sample.84, Sample.85, Sample.86, Sample.87, Sample.89, Sample.9"
+Oithona similis,NE,Not Evaluated,0,False,58,False,False,"Sample.1, Sample.10, Sample.11, Sample.14, Sample.15, Sample.17, Sample.18, Sample.2, Sample.26, Sample.27, Sample.31, Sample.32, Sample.36, Sample.37, Sample.4, Sample.41, Sample.42, Sample.43, Sample.44, Sample.45, Sample.47, Sample.48, Sample.49, Sample.5, Sample.50, Sample.51, Sample.52, Sample.54, Sample.55, Sample.56, Sample.57, Sample.58, Sample.59, Sample.60, Sample.61, Sample.62, Sample.63, Sample.64, Sample.65, Sample.67, Sample.68, Sample.69, Sample.7, Sample.70, Sample.73, Sample.74, Sample.75, Sample.77, Sample.78, Sample.79, Sample.80, Sample.81, Sample.82, Sample.83, Sample.84, Sample.85, Sample.86, Sample.87"
+Ophiopholis aculeata,NE,Not Evaluated,0,False,59,False,False,"Sample.1, Sample.14, Sample.15, Sample.16, Sample.17, Sample.18, Sample.19, Sample.2, Sample.20, Sample.21, Sample.22, Sample.23, Sample.24, Sample.25, Sample.33, Sample.34, Sample.35, Sample.38, Sample.39, Sample.4, Sample.40, Sample.41, Sample.42, Sample.43, Sample.44, Sample.45, Sample.49, Sample.50, Sample.51, Sample.52, Sample.54, Sample.55, Sample.56, Sample.57, Sample.58, Sample.59, Sample.60, Sample.61, Sample.62, Sample.63, Sample.64, Sample.65, Sample.66, Sample.68, Sample.69, Sample.70, Sample.71, Sample.72, Sample.75, Sample.76, Sample.77, Sample.78, Sample.79, Sample.80, Sample.81, Sample.82, Sample.83, Sample.84, Sample.85"

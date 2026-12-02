@@ -1,0 +1,174 @@
+species,n_sequences,role
+Acartia hudsonica,60,held out (unseen-species test)
+Acartia longiremis,40,train + test
+Alitta virens,32,train + test
+Ammodytes dubius,12,train + test
+Amphipholis squamata,46,train + test
+Amphitrite cirrata,14,held out (unseen-species test)
+Anaphothrips obscurus,43,train + test
+Anobothrus gracilis,3,train only (few sequences)
+Aphrodita hastata,6,train + test
+Arctica islandica,12,train + test
+Arenicola marina,30,train + test
+Asterias forbesi,21,held out (unseen-species test)
+Asterias rubens,60,train + test
+Astrotorhynchus intermedius,2,train only (few sequences)
+Balaenoptera acutorostrata,10,train + test
+Balanus crenatus,60,held out (unseen-species test)
+Bathypolypus pugniger,4,train + test
+Bipalponephtys neotena,8,train + test
+Boltenia echinata,8,train + test
+Boreochiton ruber,10,train + test
+Bougainvillia muscus,7,held out (unseen-species test)
+Calanus finmarchicus,13,train + test
+Calycella syringa,1,train only (few sequences)
+Canis lupus,60,train + test
+Centropages hamatus,8,train + test
+Chaetoderma nitidulum,15,train + test
+Chlamys islandica,1,train only (few sequences)
+Chrysoperla rufilabris,32,train + test
+Clathria unica,3,train only (few sequences)
+Clausocalanus pergens,13,train + test
+Clupea harengus,60,train + test
+Clytia hemisphaerica,25,train + test
+Colus stimpsoni,1,train only (few sequences)
+Coryphella gracilis,36,train + test
+Coryphella verrucosa,60,train + test
+Crella elegans,2,train only (few sequences)
+Crossaster papposus,35,train + test
+Ctenodiscus crispatus,13,train + test
+Cyanea capillata,44,train + test
+Dendrobeania multiseriata,1,train only (few sequences)
+Dendrobeania murrayana,2,train only (few sequences)
+Diaphoreolis viridis,60,train + test
+Dorvillea kastjani,3,train only (few sequences)
+Doto coronata,46,train + test
+Dynamena pumila,1,train only (few sequences)
+Echinarachnius parma,38,train + test
+Ectyonopsis pluridentata,1,train only (few sequences)
+Ennucula tenuis,19,train + test
+Eualus pusiolus,3,train only (few sequences)
+Euclymene zonalis CMC02,4,held out (unseen-species test)
+Eurytemora herdmani,3,train only (few sequences)
+Evadne nordmanni,39,held out (unseen-species test)
+Galathowenia oculata,20,train + test
+Glycera capitata,23,held out (unseen-species test)
+Glycera dibranchiata,29,train + test
+Gorgonocephalus arcticus,24,train + test
+Halcampa chrysanthellum,1,train only (few sequences)
+Halichoerus grypus,22,train + test
+Halichondria panicea,46,train + test
+Haliclona oculata,9,train + test
+Halisarca dujardinii,5,train + test
+Halocladius variabilis,60,train + test
+Halocynthia pyriformis,6,held out (unseen-species test)
+Hippoglossoides platessoides,27,held out (unseen-species test)
+Hippoglossus hippoglossus,28,train + test
+Homo sapiens,60,train + test
+Hyas coarctatus,18,train + test
+Hybocodon prolifer,1,train only (few sequences)
+Hymeraphia stellifera,1,train only (few sequences)
+Ischyrocerus anguipes 2,11,train + test
+Jassa marmorata,60,held out (unseen-species test)
+Lacuna vincta,25,train + test
+Lanassa venusta,1,train only (few sequences)
+Laona quadrata,5,train + test
+Laonice cirrata,15,held out (unseen-species test)
+Laphania boecki,1,train only (few sequences)
+Leaena ebranchiata,1,train only (few sequences)
+Lebbeus groenlandicus,12,held out (unseen-species test)
+Lepidonotus squamatus CMC02,19,train + test
+Leptasterias littoralis,20,train + test
+Leptasterias polaris,11,held out (unseen-species test)
+Littorina littorea,60,train + test
+Lizzia blondina,4,train + test
+Lophius americanus,27,train + test
+Lucernaria quadricornis,5,train + test
+Lumpenus lampretaeformis,24,train + test
+Macoma calcarea,30,train + test
+Maliattha synochitis,37,train + test
+Marenzelleria viridis,29,train + test
+Margarites costalis,6,train + test
+Meganyctiphanes norvegica,14,held out (unseen-species test)
+Melanogrammus aeglefinus,60,train + test
+Meleagris gallopavo,14,train + test
+Membranipora membranacea,38,train + test
+Metridia lucens,60,train + test
+Metridium senile,16,train + test
+Microstomum compositum,3,train only (few sequences)
+Microstomum crildensis,2,train only (few sequences)
+Micrura varicolor,2,train only (few sequences)
+Mitrocomella polydiademata,13,train + test
+Modiolus modiolus,60,train + test
+Monocorophium insidiosum,37,train + test
+Mytilus edulis,60,train + test
+Mytilus galloprovincialis,60,held out (unseen-species test)
+Mytilus trossulus,60,held out (unseen-species test)
+Myxicola infundibulum CMC01,5,held out (unseen-species test)
+Nanomia cara,20,train + test
+Nicomache lumbricalis,7,held out (unseen-species test)
+Nicomache minor,2,train only (few sequences)
+Nothria conchylega CMC02,3,train only (few sequences)
+Obelia geniculata,32,held out (unseen-species test)
+Obelia longissima,17,train + test
+Oithona similis,60,train + test
+Ophelina acuminata CMC01,2,train only (few sequences)
+Ophelina acuminata CMC02,4,held out (unseen-species test)
+Ophiacantha bidentata,15,train + test
+Ophiopholis aculeata,60,train + test
+Ophiura robusta,7,held out (unseen-species test)
+Ophiura sarsii,60,train + test
+Orthopyxis integra,4,held out (unseen-species test)
+Paracalanus parvus,60,train + test
+Parvicardium pinnulatum,3,train only (few sequences)
+Pherusa affinis,5,train + test
+Pholoe minuta,26,train + test
+Phyllodoce maculata,3,train only (few sequences)
+Pleopis polyphemoides,18,train + test
+Plocamionida ambigua,4,train + test
+Pollachius virens,60,held out (unseen-species test)
+Polycirrus eximius,7,held out (unseen-species test)
+Polydora onagawaensis,34,held out (unseen-species test)
+Polygordius jouinae,13,train + test
+Prionace glauca,60,train + test
+Prionospio steenstrupi,18,held out (unseen-species test)
+Proclea malmgreni,1,train only (few sequences)
+Pseudocalanus major,17,train + test
+Pseudocalanus mimus,60,held out (unseen-species test)
+Pseudocalanus minutus,60,held out (unseen-species test)
+Pseudocalanus moultoni,60,train + test
+Pseudocalanus newmani,60,held out (unseen-species test)
+Pseudopleuronectes americanus,19,held out (unseen-species test)
+Pseudopotamilla reniformis,12,train + test
+Ptomascopus morio,10,train + test
+Ptychogena crocea,3,train only (few sequences)
+Sarsia tubulosa,34,train + test
+Scoloplos acutus,2,train only (few sequences)
+Scoloplos armiger,20,train + test
+Scomber scombrus,60,train + test
+Semibalanus balanoides,60,train + test
+Sphaerotylus capitatus,1,train only (few sequences)
+Stephanasterias albula,2,train only (few sequences)
+Strongylocentrotus droebachiensis,60,train + test
+Strongylocentrotus pallidus,43,train + test
+Synchaeta vorax,12,train + test
+Temora longicornis,19,held out (unseen-species test)
+Terebellides stroemii CMC01,3,train only (few sequences)
+Terebellides stroemii CMC03,1,train only (few sequences)
+Terebellides stroemii CMC04,4,held out (unseen-species test)
+Tergipes tergipes,17,train + test
+Terschellingia longicaudata,2,train only (few sequences)
+Testudinalia testudinalis,7,train + test
+Thelepus cincinnatus,21,held out (unseen-species test)
+Thyasira gouldii,7,train + test
+Thysanoessa raschii,60,train + test
+Tiaropsis multicirrata,9,train + test
+Tortanus discaudatus,6,train + test
+Turbonilla powhatani,5,train + test
+Turtonia minuta,29,train + test
+Urophycis chuss,16,held out (unseen-species test)
+Urophycis tenuis,3,train only (few sequences)
+Urticina crassicornis,2,train only (few sequences)
+Yoldia scissurata,2,train only (few sequences)
+Yoldiella nana,2,train only (few sequences)
+Zoarces americanus,10,train + test

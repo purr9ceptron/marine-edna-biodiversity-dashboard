@@ -1,0 +1,4 @@
+species,iucn_category,iucn_label,conservation_weight,is_threatened,n_sites_detected,is_single_site,is_single_site_threatened,sites_detected
+Hippoglossoides platessoides,EN,Endangered,4,True,1,True,True,Sample.76
+Melanogrammus aeglefinus,VU,Vulnerable,3,True,1,True,True,Sample.28
+Pseudopleuronectes americanus,VU,Vulnerable,3,True,1,True,True,Sample.28

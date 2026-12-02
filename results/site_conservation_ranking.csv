@@ -1,0 +1,92 @@
+Priority_Rank,Site,Samples,Active_Samples,Total_Reads,Species_Richness,Genus_Only_Taxa,Conservation_Score,Threatened_Species_Count,CR,EN,VU,NT,LC,NE_DD,Single_Site_Species,Single_Site_Threatened,Threatened_Species,Single_Site_Threatened_List,Status
+1,Sample.28,1,1,14058,15,0,8,2,0,0,2,1,0,12,10,2,"Melanogrammus aeglefinus, Pseudopleuronectes americanus","Melanogrammus aeglefinus, Pseudopleuronectes americanus",Priority (Threatened)
+2,Sample.76,1,1,2686,8,0,4,1,0,1,0,0,0,7,1,1,Hippoglossoides platessoides,Hippoglossoides platessoides,Priority (Threatened)
+3,Sample.22,1,1,1233,13,0,3,0,0,0,0,1,1,11,3,0,,,Evaluated
+4,Sample.83,1,1,32747,26,0,1,0,0,0,0,0,1,25,1,0,,,Evaluated
+5,Sample.15,1,1,11104,21,0,1,0,0,0,0,0,1,20,1,0,,,Evaluated
+6,Sample.4,1,1,1957,21,0,1,0,0,0,0,0,1,20,2,0,,,Evaluated
+7,Sample.85,1,1,9378,21,0,1,0,0,0,0,0,1,20,2,0,,,Evaluated
+8,Sample.86,1,1,41531,21,0,1,0,0,0,0,0,1,20,2,0,,,Evaluated
+9,Sample.23,1,1,7083,18,0,1,0,0,0,0,0,1,17,5,0,,,Evaluated
+10,Sample.87,1,1,38048,14,0,1,0,0,0,0,0,1,13,1,0,,,Evaluated
+11,Sample.66,1,1,281,13,0,1,0,0,0,0,0,1,12,5,0,,,Evaluated
+12,Sample.35,1,1,4275,11,0,1,0,0,0,0,0,1,10,1,0,,,Evaluated
+13,Sample.58,1,1,8652,9,0,1,0,0,0,0,0,1,8,0,0,,,Evaluated
+14,Sample.30,1,1,109,8,0,1,0,0,0,0,0,1,7,1,0,,,Evaluated
+15,Sample.44,1,1,2969,25,0,0,0,0,0,0,0,0,25,0,0,,,Evaluated
+16,Sample.46,1,1,14072,22,0,0,0,0,0,0,0,0,22,1,0,,,Evaluated
+17,Sample.2,1,1,2860,21,0,0,0,0,0,0,0,0,21,1,0,,,Evaluated
+18,Sample.45,1,1,4743,21,0,0,0,0,0,0,0,0,21,0,0,,,Evaluated
+19,Sample.5,1,1,4021,21,0,0,0,0,0,0,0,0,21,0,0,,,Evaluated
+20,Sample.38,1,1,2628,20,1,0,0,0,0,0,0,0,20,1,0,,,Evaluated
+21,Sample.50,1,1,3825,20,0,0,0,0,0,0,0,0,20,1,0,,,Evaluated
+22,Sample.1,1,1,15085,19,0,0,0,0,0,0,0,0,19,3,0,,,Evaluated
+23,Sample.11,1,1,72919,19,0,0,0,0,0,0,0,0,19,0,0,,,Evaluated
+24,Sample.84,1,1,3105,18,0,0,0,0,0,0,0,0,18,0,0,,,Evaluated
+25,Sample.10,1,1,13859,17,0,0,0,0,0,0,0,0,17,3,0,,,Evaluated
+26,Sample.39,1,1,3437,17,0,0,0,0,0,0,0,0,17,3,0,,,Evaluated
+27,Sample.40,1,1,863,16,0,0,0,0,0,0,0,0,16,2,0,,,Evaluated
+28,Sample.48,1,1,3418,16,0,0,0,0,0,0,0,0,16,2,0,,,Evaluated
+29,Sample.7,1,1,13412,16,0,0,0,0,0,0,0,0,16,1,0,,,Evaluated
+30,Sample.8,1,1,23625,16,0,0,0,0,0,0,0,0,16,1,0,,,Evaluated
+31,Sample.41,1,1,23666,15,0,0,0,0,0,0,0,0,15,0,0,,,Evaluated
+32,Sample.49,1,1,738,15,0,0,0,0,0,0,0,0,15,0,0,,,Evaluated
+33,Sample.51,1,1,24311,15,0,0,0,0,0,0,0,0,15,0,0,,,Evaluated
+34,Sample.17,1,1,9553,14,0,0,0,0,0,0,0,0,14,2,0,,,Evaluated
+35,Sample.56,1,1,4716,14,0,0,0,0,0,0,0,0,14,0,0,,,Evaluated
+36,Sample.80,1,1,13574,14,0,0,0,0,0,0,0,0,14,0,0,,,Evaluated
+37,Sample.42,1,1,20120,13,0,0,0,0,0,0,0,0,13,0,0,,,Evaluated
+38,Sample.9,1,1,5929,13,0,0,0,0,0,0,0,0,13,2,0,,,Evaluated
+39,Sample.20,1,1,1311,12,0,0,0,0,0,0,0,0,12,2,0,,,Evaluated
+40,Sample.47,1,1,5509,12,0,0,0,0,0,0,0,0,12,0,0,,,Evaluated
+41,Sample.68,1,1,317,12,0,0,0,0,0,0,0,0,12,2,0,,,Evaluated
+42,Sample.14,1,1,9235,11,0,0,0,0,0,0,0,0,11,0,0,,,Evaluated
+43,Sample.16,1,1,2989,11,0,0,0,0,0,0,0,0,11,1,0,,,Evaluated
+44,Sample.24,1,1,421,11,0,0,0,0,0,0,0,0,11,1,0,,,Evaluated
+45,Sample.52,1,1,29695,11,0,0,0,0,0,0,0,0,11,0,0,,,Evaluated
+46,Sample.18,1,1,2412,10,0,0,0,0,0,0,0,0,10,1,0,,,Evaluated
+47,Sample.19,1,1,9820,10,0,0,0,0,0,0,0,0,10,1,0,,,Evaluated
+48,Sample.21,1,1,695,10,0,0,0,0,0,0,0,0,10,0,0,,,Evaluated
+49,Sample.25,1,1,236,10,0,0,0,0,0,0,0,0,10,3,0,,,Evaluated
+50,Sample.54,1,1,28025,10,0,0,0,0,0,0,0,0,10,0,0,,,Evaluated
+51,Sample.55,1,1,3302,10,0,0,0,0,0,0,0,0,10,0,0,,,Evaluated
+52,Sample.62,1,1,15216,10,0,0,0,0,0,0,0,0,10,0,0,,,Evaluated
+53,Sample.79,1,1,2897,10,0,0,0,0,0,0,0,0,10,0,0,,,Evaluated
+54,Sample.57,1,1,25024,9,0,0,0,0,0,0,0,0,9,0,0,,,Evaluated
+55,Sample.65,1,1,377,9,0,0,0,0,0,0,0,0,9,1,0,,,Evaluated
+56,Sample.75,1,1,3278,9,0,0,0,0,0,0,0,0,9,0,0,,,Evaluated
+57,Sample.78,1,1,68165,9,0,0,0,0,0,0,0,0,9,1,0,,,Evaluated
+58,Sample.81,1,1,4119,9,0,0,0,0,0,0,0,0,9,0,0,,,Evaluated
+59,Sample.59,1,1,2198,8,0,0,0,0,0,0,0,0,8,0,0,,,Evaluated
+60,Sample.64,1,1,4418,8,0,0,0,0,0,0,0,0,8,0,0,,,Evaluated
+61,Sample.43,1,1,2314,7,0,0,0,0,0,0,0,0,7,0,0,,,Evaluated
+62,Sample.60,1,1,1660,7,0,0,0,0,0,0,0,0,7,0,0,,,Evaluated
+63,Sample.63,1,1,9379,7,0,0,0,0,0,0,0,0,7,1,0,,,Evaluated
+64,Sample.69,1,1,4052,7,0,0,0,0,0,0,0,0,7,0,0,,,Evaluated
+65,Sample.71,1,1,767,7,0,0,0,0,0,0,0,0,7,0,0,,,Evaluated
+66,Sample.77,1,1,16615,7,0,0,0,0,0,0,0,0,7,0,0,,,Evaluated
+67,Sample.61,1,1,2172,6,0,0,0,0,0,0,0,0,6,0,0,,,Evaluated
+68,Sample.72,1,1,890,6,0,0,0,0,0,0,0,0,6,0,0,,,Evaluated
+69,Sample.82,1,1,10542,6,0,0,0,0,0,0,0,0,6,0,0,,,Evaluated
+70,Sample.33,1,1,583,5,0,0,0,0,0,0,0,0,5,1,0,,,Evaluated
+71,Sample.34,1,1,1914,5,0,0,0,0,0,0,0,0,5,0,0,,,Evaluated
+72,Sample.70,1,1,3043,5,0,0,0,0,0,0,0,0,5,0,0,,,Evaluated
+73,Sample.32,1,1,1025,4,0,0,0,0,0,0,0,0,4,0,0,,,Evaluated
+74,Sample.36,1,1,2794,4,0,0,0,0,0,0,0,0,4,0,0,,,Evaluated
+75,Sample.73,1,1,2184,4,0,0,0,0,0,0,0,0,4,0,0,,,Evaluated
+76,Sample.74,1,1,5053,4,0,0,0,0,0,0,0,0,4,0,0,,,Evaluated
+77,Sample.27,1,1,3654,3,0,0,0,0,0,0,0,0,3,0,0,,,Evaluated
+78,Sample.29,1,1,487,3,0,0,0,0,0,0,0,0,3,0,0,,,Evaluated
+79,Sample.31,1,1,1321,3,0,0,0,0,0,0,0,0,3,0,0,,,Evaluated
+80,Sample.26,1,1,458,2,0,0,0,0,0,0,0,0,2,0,0,,,Evaluated
+81,Sample.37,1,1,2206,2,0,0,0,0,0,0,0,0,2,0,0,,,Evaluated
+82,Sample.67,1,1,301,2,0,0,0,0,0,0,0,0,2,1,0,,,Evaluated
+83,Sample.12,1,1,254,1,0,0,0,0,0,0,0,0,1,0,0,,,Evaluated
+84,Sample.13,1,1,398,1,0,0,0,0,0,0,0,0,1,0,0,,,Evaluated
+85,Sample.89,1,1,1309,1,0,0,0,0,0,0,0,0,1,0,0,,,Evaluated
+86,Sample.3,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,No DNA detected
+87,Sample.53,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,No DNA detected
+88,Sample.6,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,No DNA detected
+89,Sample.88,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,No DNA detected
+90,Sample.90,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,No DNA detected
+91,Sample.91,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,No DNA detected
