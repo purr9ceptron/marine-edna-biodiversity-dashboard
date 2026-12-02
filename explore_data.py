@@ -1,0 +1,10 @@
+import pandas as pd
+df = pd.read_csv("ESI22.COI.FilteredMergedASVtable.csv")
+print("--- First 5 rows ---")
+print(df.head())
+print("\n--- Basic Info ---")
+print(df.info())
+print("\n--- Unique species ---")
+print(df["Species"].unique())
+print("\n--- Total unique species ---")
+print(df["Species"].nunique())
